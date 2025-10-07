@@ -67,6 +67,13 @@ import { Home, Folder } from 'lucide-vue-next'
               <a href="/kelas"> <Folder class="mr-2" /><span>Kelas</span> </a>
             </SidebarMenuButton>
           </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton asChild>
+              <a href="/student-payments">
+                <Folder class="mr-2" /><span>Student Payments</span>
+              </a>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
         </SidebarMenu>
       </SidebarGroup>
     </SidebarContent>

@@ -25,4 +25,9 @@ class KomponenBiaya extends Model
     'id_kelas',
     'id_jurusan',
     ];
+
+    public function programStudi()
+    {
+        return $this->belongsTo(SIATProgramStudi::class, 'id_jurusan', 'kode_programstudi');
+    }
 }

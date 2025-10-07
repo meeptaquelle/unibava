@@ -46,6 +46,23 @@ use App\Http\Controllers\KomponenBiayaController;
 
 Route::apiResource('komponen_biaya', KomponenBiayaController::class);
 
+use App\Http\Controllers\StudentPaymentsController;
+
+// Route untuk student payments
+Route::prefix('student-payments')->group(function () {
+    // Get form data (dropdown data)
+    Route::get('/form-data', [StudentPaymentsController::class, 'getFormData']);
+    
+    // Get semester codes based on payment group and jurusan
+    Route::get('/semester-codes', [StudentPaymentsController::class, 'getSemesterCodes']);
+    
+    // Get phases based on payment group, jurusan, and semester
+    Route::get('/phases', [StudentPaymentsController::class, 'getPhases']);
+});
+
+// CRUD routes untuk student payments
+Route::apiResource('student-payments', StudentPaymentsController::class);
+
 Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
 });

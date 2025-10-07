@@ -47,6 +47,13 @@ const routes = [
     name: 'KomponenBiaya',
     component: () => import('@/views/KomponenBiaya.vue'),
   },
+  {
+    path: '/student-payments',
+    name: 'StudentPayments',
+    component: () => import('@/views/StudentPayments.vue'),
+  },
+  {
+  }
 ]
 
 const router = createRouter({

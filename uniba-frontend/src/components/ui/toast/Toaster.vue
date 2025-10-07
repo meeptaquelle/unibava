@@ -25,8 +25,6 @@ const { toasts } = useToast()
       </div>
       <component :is="toast.action" />
     </Toast>
-    <ToastViewport
-      class="fixed z-[100] flex max-h-screen w-full flex-col gap-2 p-4 sm:top-0 sm:right-0 sm:flex-col md:max-w-[420px]"
-    />
+    <ToastViewport/>
   </ToastProvider>
 </template>
